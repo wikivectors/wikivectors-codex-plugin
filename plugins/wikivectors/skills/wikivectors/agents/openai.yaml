@@ -1,0 +1,5 @@
+interface:
+  display_name: "WikiVectors Wikipedia Research"
+  short_description: "Search and cite current English Wikipedia with exact revision permalinks"
+  brand_color: "#86A5FF"
+  default_prompt: "Use $wikivectors to verify a current or historical fact against English Wikipedia with exact revision citations."

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Search Wikipedia"
+  short_description: "Search current English Wikipedia paragraphs by meaning and keywords"
+  brand_color: "#86A5FF"
+  default_prompt: "Use $search-wikipedia to find the best Wikipedia paragraphs and revision links for a topic."

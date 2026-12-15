@@ -1,0 +1,5 @@
+interface:
+  display_name: "Wikipedia Recent Changes"
+  short_description: "Check recent Wikipedia edits and paragraph-level diffs"
+  brand_color: "#86A5FF"
+  default_prompt: "Use $wikipedia-changes to inspect recent Wikipedia edits and diff links for a page or pattern."

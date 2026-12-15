@@ -1,0 +1,5 @@
+interface:
+  display_name: "Wikipedia Infobox Facts"
+  short_description: "Fetch structured infobox facts for a person, place, or organization"
+  brand_color: "#86A5FF"
+  default_prompt: "Use $wikipedia-facts to pull structured infobox facts and a revision link for a Wikipedia entity."

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Ask Wikipedia"
+  short_description: "Get a short, cited answer from current English Wikipedia"
+  brand_color: "#86A5FF"
+  default_prompt: "Use $ask-wikipedia to answer a factual question with exact Wikipedia revision permalinks."

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Check Wikipedia Claims"
+  short_description: "Fact-check 1-10 claims against current Wikipedia with revision proof"
+  brand_color: "#86A5FF"
+  default_prompt: "Use $check-wikipedia-claims to verify a list of factual claims against current English Wikipedia."

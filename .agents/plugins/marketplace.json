@@ -1,0 +1,20 @@
+{
+  "name": "wikivectors",
+  "interface": {
+    "displayName": "WikiVectors"
+  },
+  "plugins": [
+    {
+      "name": "wikivectors",
+      "source": {
+        "source": "local",
+        "path": "./plugins/wikivectors"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Education & Research"
+    }
+  ]
+}

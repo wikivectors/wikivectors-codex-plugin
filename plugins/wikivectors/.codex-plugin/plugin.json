@@ -1,0 +1,48 @@
+{
+  "name": "wikivectors",
+  "version": "0.1.0",
+  "description": "Search and cite current English Wikipedia (updated within the hour) with exact revision permalinks, cited answers, batch fact-checking, infobox facts, tables, and change feeds.",
+  "author": {
+    "name": "WikiVectors (Bionics LLC)",
+    "email": "matt@bidwellhq.com",
+    "url": "https://wikivectors.com"
+  },
+  "homepage": "https://wikivectors.com/docs/mcp#codex-plugin",
+  "repository": "https://github.com/wikivectors/wikivectors-codex-plugin",
+  "license": "MIT",
+  "keywords": [
+    "wikipedia",
+    "mcp",
+    "search",
+    "fact-checking",
+    "grounding",
+    "citations",
+    "rag",
+    "research"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "WikiVectors",
+    "shortDescription": "Current English Wikipedia with exact revision citations",
+    "longDescription": "Give Codex current English Wikipedia — updated within the hour — with exact revision permalinks and CC BY-SA 4.0 citations. Connects all 11 WikiVectors MCP tools over Streamable HTTP OAuth (1,000 free searches/month, no credit card) alongside curated skills for cited answers, hybrid paragraph search, batch fact-checking, structured infobox facts, wikitables, and recent Wikipedia edit monitoring.",
+    "developerName": "WikiVectors (Bionics LLC)",
+    "category": "Education & Research",
+    "capabilities": [
+      "Read",
+      "Interactive"
+    ],
+    "brandColor": "#111522",
+    "brandColorDark": "#86A5FF",
+    "logo": "./assets/icon.png",
+    "composerIcon": "./assets/icon.png",
+    "websiteURL": "https://wikivectors.com",
+    "privacyPolicyURL": "https://wikivectors.com/privacy",
+    "termsOfServiceURL": "https://wikivectors.com/terms",
+    "defaultPrompt": [
+      "Use $ask-wikipedia to answer a question with exact Wikipedia revision citations",
+      "Use $check-wikipedia-claims to verify a list of facts against current Wikipedia",
+      "Use $wikipedia-facts to pull structured infobox facts for a person or organization"
+    ]
+  }
+}
